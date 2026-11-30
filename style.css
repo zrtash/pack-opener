@@ -4906,3 +4906,9 @@ button {
     padding-right: 7px;
   }
 }
+
+/* Скрываем переключатель языка при открытой авторизации */
+body:has(#auth-modal[style*="display: flex"]) .language-switch-row {
+    visibility: hidden;
+    pointer-events: none;
+}
