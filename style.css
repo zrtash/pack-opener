@@ -4853,7 +4853,7 @@ button {
   bottom: 70px;
   right: 20px;
 
-  z-index: 10001;
+  z-index: 80;
 }
 .language-toggle {
   flex: 0 0 auto;
