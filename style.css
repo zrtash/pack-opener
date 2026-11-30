@@ -3363,6 +3363,7 @@ button {
   position: fixed;
   bottom: 80px;
   right: 20px;
+  z-index: 1;
 }
 .language-toggle {
   flex: 0 0 auto;
