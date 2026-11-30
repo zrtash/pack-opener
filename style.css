@@ -3386,8 +3386,8 @@ button {
 .language-toggle:hover { background: #26364d; border-color: #38bdf8; color: #f8fafc; }
 .language-toggle:focus-visible { outline: 3px solid rgba(56, 189, 248, .55); outline-offset: 2px; }
 @media (max-width: 420px) {
-  .language-switch-row { min-height: 22px; }
-  .language-toggle { min-width: 50px; min-height: 23px; padding: 4px 7px; font-size: 10px; }
+  .language-switch-row { min-height: 22px;  z-index: 1; }
+  .language-toggle { min-width: 50px; min-height: 23px; padding: 4px 7px; font-size: 10px; z-index: 1; }
   .coins-badge { padding: 5px 8px; font-size: 12px; }
   .counter { font-size: 11px; }
   .player-profile-btn { gap: 5px; padding-right: 7px; }
